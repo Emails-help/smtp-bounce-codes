@@ -1,0 +1,390 @@
+[
+  {
+    "class": 2,
+    "class_meaning": "success",
+    "code": "211",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Information",
+    "summary": "The server reports its status or supplies system help.",
+    "title": "System status, or system help reply"
+  },
+  {
+    "class": 2,
+    "class_meaning": "success",
+    "code": "214",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Information",
+    "summary": "The server provides human-readable command or usage guidance.",
+    "title": "Help message"
+  },
+  {
+    "class": 2,
+    "class_meaning": "success",
+    "code": "220",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Connections",
+    "summary": "The SMTP server is ready to begin a session.",
+    "title": "Service ready"
+  },
+  {
+    "class": 2,
+    "class_meaning": "success",
+    "code": "221",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Connections",
+    "summary": "The server is ending the SMTP connection.",
+    "title": "Service closing transmission channel"
+  },
+  {
+    "class": 2,
+    "class_meaning": "success",
+    "code": "250",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server completed the requested SMTP action.",
+    "title": "Requested mail action okay, completed"
+  },
+  {
+    "class": 2,
+    "class_meaning": "success",
+    "code": "251",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server will forward the message to another address.",
+    "title": "User not local; will forward"
+  },
+  {
+    "class": 2,
+    "class_meaning": "success",
+    "code": "252",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server cannot verify the mailbox but will accept the message and try delivering it.",
+    "title": "Cannot VRFY user, but will accept message and attempt delivery"
+  },
+  {
+    "class": 3,
+    "class_meaning": "positive intermediate",
+    "code": "354",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "n/a",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server is ready to receive message data; the client must send the data terminator.",
+    "title": "Start mail input"
+  },
+  {
+    "class": 4,
+    "class_meaning": "transient failure",
+    "code": "421",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "later",
+    "source": "rfc5321",
+    "subject": "Connections",
+    "summary": "The server is temporarily unavailable and will close the connection.",
+    "title": "Service not available, closing transmission channel"
+  },
+  {
+    "class": 4,
+    "class_meaning": "transient failure",
+    "code": "450",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "later",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The recipient mailbox is temporarily unavailable or blocked.",
+    "title": "Requested mail action not taken: mailbox unavailable"
+  },
+  {
+    "class": 4,
+    "class_meaning": "transient failure",
+    "code": "451",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "later",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "A local processing problem interrupted the requested operation.",
+    "title": "Requested action aborted: local error in processing"
+  },
+  {
+    "class": 4,
+    "class_meaning": "transient failure",
+    "code": "452",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "later",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The receiving system temporarily lacks enough storage for the operation.",
+    "title": "Requested action not taken: insufficient system storage"
+  },
+  {
+    "class": 4,
+    "class_meaning": "transient failure",
+    "code": "455",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "later",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server temporarily cannot handle the requested command parameters.",
+    "title": "Server unable to accommodate parameters"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "500",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Syntax",
+    "summary": "The server did not recognize the command or its syntax.",
+    "title": "Syntax error, command unrecognized"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "501",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Syntax",
+    "summary": "The command includes incorrectly formatted arguments.",
+    "title": "Syntax error in parameters or arguments"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "502",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Syntax",
+    "summary": "The server recognizes the command but does not implement it.",
+    "title": "Command not implemented"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "503",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Syntax",
+    "summary": "Commands were sent in an order the server cannot accept.",
+    "title": "Bad sequence of commands"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "504",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Syntax",
+    "summary": "The server does not implement a requested command parameter.",
+    "title": "Command parameter not implemented"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "521",
+    "kind": "reply",
+    "references": [
+      "RFC 7504 §3"
+    ],
+    "retry": "no",
+    "source": "rfc7504",
+    "subject": "Connections",
+    "summary": "At connection opening, the host declares that it never accepts mail.",
+    "title": "Host does not accept mail"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "550",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server refuses the action, possibly because of an unavailable mailbox, denied access or policy.",
+    "title": "Requested action not taken: mailbox unavailable"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "551",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The recipient is not local; the server suggests another address.",
+    "title": "User not local; please try forward path"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "552",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The requested mail operation exceeded its storage allowance.",
+    "title": "Requested mail action aborted: exceeded storage allocation"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "553",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server rejects the mailbox name, possibly because of invalid syntax.",
+    "title": "Requested action not taken: mailbox name not allowed"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "554",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The transaction failed; at connection opening this can mean no SMTP service is available.",
+    "title": "Transaction failed"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "555",
+    "kind": "reply",
+    "references": [
+      "RFC 5321 §4.2.2",
+      "RFC 5321 §4.2.3"
+    ],
+    "retry": "no",
+    "source": "rfc5321",
+    "subject": "Mail system",
+    "summary": "The server does not recognize or implement parameters supplied to MAIL FROM or RCPT TO.",
+    "title": "MAIL FROM/RCPT TO parameters not recognized or not implemented"
+  },
+  {
+    "class": 5,
+    "class_meaning": "permanent failure",
+    "code": "556",
+    "kind": "reply",
+    "references": [
+      "RFC 7504 §4"
+    ],
+    "retry": "no",
+    "source": "rfc7504",
+    "subject": "Mail system",
+    "summary": "An intermediate server determined without connecting that the destination does not accept mail.",
+    "title": "Domain does not accept mail"
+  }
+]
