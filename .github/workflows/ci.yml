@@ -43,7 +43,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Offline Node lookup tests
-        run: node --test tests/lookup.test.mjs
+        run: |
+          node --test
+          node --test tests/helpers/parity.mjslookup.test.mjs
       - name: Verify recursive test discovery does not wait for stdin
         run: node --test tests/
       - name: Cross-language parity
