@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "properties": {
+      "class": {
+        "enum": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "class_meaning": {
+        "type": "string",
+        "minLength": 1
+      },
+      "code": {
+        "type": "string",
+        "pattern": "^[2345][0-9]{2}$"
+      },
+      "kind": {
+        "const": "reply"
+      },
+      "references": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "retry": {
+        "enum": [
+          "no",
+          "later",
+          "n/a"
+        ]
+      },
+      "source": {
+        "enum": [
+          "rfc5321",
+          "rfc7504"
+        ]
+      },
+      "subject": {
+        "type": "string",
+        "minLength": 1
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "class",
+      "class_meaning",
+      "code",
+      "kind",
+      "references",
+      "retry",
+      "source",
+      "subject",
+      "summary",
+      "title"
+    ],
+    "additionalProperties": false
+  },
+  "uniqueItems": true
+}

@@ -1,0 +1,19 @@
+{
+  "name": "smtp-bounce-codes",
+  "version": "0.1.0",
+  "description": "Offline SMTP reply and enhanced status code lookup",
+  "author": "Emails.help",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    }
+  },
+  "engines": { "node": ">=20" },
+  "files": ["index.js", "index.d.ts", "smtp-bounce-codes.json"],
+  "scripts": { "test": "node --test ../tests/*.test.mjs" },
+  "dependencies": {}
+}
