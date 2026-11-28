@@ -80,8 +80,8 @@ class LookupTests(unittest.TestCase):
         codes = [case['code'] for case in FIXTURES['lookup']]
         codes += [cls + entry['code'][1:] for entry in DATA['enhanced'] for cls in DATA['classes']]
         codes += [entry['code'] for entry in DATA['replies']]
-        result = subprocess.run(['node', str(ROOT/'tests/parity.mjs')], input=json.dumps({'parse': texts, 'lookup': codes, 'provider': [SYNTHETIC]}),
-                                capture_output=True, text=True, encoding='utf-8', check=True)
+        result = subprocess.run(['node', str(ROOT/'tests/helpers/parity.mjs'), '--stdin'], input=json.dumps({'parse': texts, 'lookup': codes, 'provider': [SYNTHETIC]}),
+                                capture_output=True, text=True, encoding='utf-8', check=True, timeout=30)
         self.assertEqual(json.loads(result.stdout), {'parse': [parse(t) for t in texts], 'lookup': [lookup(c) for c in codes],
                                                     'explain': [explain(t, [SYNTHETIC]) for t in texts]})
 
