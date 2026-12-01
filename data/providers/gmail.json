@@ -1,0 +1,717 @@
+[
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "450",
+      "enhanced": "4.2.1",
+      "text_prefix": "The user you are trying to contact is receiving email too quickly"
+    },
+    "meaning": "The recipient is getting mail faster than Gmail allows right now.",
+    "action": "Wait and resend later; delivery succeeds once the recipient can receive again.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "450",
+      "enhanced": "4.2.1",
+      "text_prefix": "The user you are trying to contact is receiving email at a rate"
+    },
+    "meaning": "The recipient is getting mail faster than Gmail allows right now.",
+    "action": "Wait and resend later.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "452",
+      "enhanced": "4.2.2",
+      "text_prefix": "The recipient's inbox is out of storage space."
+    },
+    "meaning": "The recipient’s Google storage is full, so new mail is held back for now.",
+    "action": "Tell the recipient to free up Google storage, then resend.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.3.0",
+      "text_prefix": "Temporary System Problem."
+    },
+    "meaning": "A temporary problem on Gmail’s side.",
+    "action": "Retry later; most servers do this automatically.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.4.5",
+      "text_prefix": "Server busy, try again later."
+    },
+    "meaning": "Gmail’s server was busy.",
+    "action": "Retry later.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "452",
+      "enhanced": "4.5.3",
+      "text_prefix": "Your message has too many recipients."
+    },
+    "meaning": "The message lists more recipients than Gmail accepts in one go.",
+    "action": "Send to fewer recipients per message.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.0",
+      "text_prefix": "TLS required for RCPT domain"
+    },
+    "meaning": "The recipient’s domain only accepts mail over an encrypted (TLS) connection.",
+    "action": "Turn on TLS for outgoing mail on the sending server.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.0",
+      "text_prefix": "The IP address sending this message does not have a PTR record"
+    },
+    "meaning": "The sending IP has no matching reverse DNS (PTR) record, so Gmail is rate-limiting it.",
+    "action": "Ask whoever runs the sending IP to add a PTR record whose name points back to that IP.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.0",
+      "text_prefix": "This message is suspicious due to the very low reputation of the sending IP address."
+    },
+    "meaning": "Gmail is rate-limiting the sending IP because its reputation is very low.",
+    "action": "Review Google’s sender guidelines and fix what hurts reputation (unwanted mail, complaints, missing authentication).",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.0",
+      "text_prefix": "This message is suspicious due to the very low reputation of the sending domain."
+    },
+    "meaning": "Gmail blocked the message because the sending domain’s reputation is very low.",
+    "action": "Review Google’s sender guidelines and improve the domain’s sending practices.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.0",
+      "text_prefix": "This message is suspicious due to the nature of the content"
+    },
+    "meaning": "Gmail blocked the message because of its content or links.",
+    "action": "Check the content and links against Google’s sender guidelines.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "451",
+      "enhanced": "4.7.24",
+      "text_prefix": "The SPF record of the sending domain has one or more suspicious entries."
+    },
+    "meaning": "Gmail found suspicious entries in the sender’s SPF record and is rate-limiting the mail.",
+    "action": "Clean up the sending domain’s SPF record.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "451",
+      "enhanced": "4.7.26",
+      "text_prefix": "Unauthenticated email from"
+    },
+    "meaning": "The sender’s DMARC policy rejects unauthenticated mail, and a temporary DNS failure stopped Gmail from checking authentication.",
+    "action": "Retry later; if it keeps failing, check the sending domain’s DNS and SPF/DKIM.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.26",
+      "text_prefix": "This email has been rate limited because it is unauthenticated."
+    },
+    "meaning": "Neither SPF nor DKIM passed, so Gmail is rate-limiting the mail.",
+    "action": "Set up SPF or DKIM for the sending domain.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.27",
+      "text_prefix": "Your email has been rate limited because SPF authentication"
+    },
+    "meaning": "SPF did not pass for this message; Gmail requires SPF from bulk senders.",
+    "action": "Fix the SPF record for the sending domain.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.28",
+      "text_prefix": "Gmail has detected an unusual rate of"
+    },
+    "meaning": "Gmail saw an unusual volume of (unsolicited) mail from this sender and is rate-limiting it.",
+    "action": "Slow down, and follow Google’s bulk sender guidelines.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.28",
+      "text_prefix": "Gmail has detected an unusual amount of unsolicited email"
+    },
+    "meaning": "Gmail temporarily blocked the sending IP for an unusual amount of unwanted mail.",
+    "action": "Stop the unwanted mail and follow Google’s bulk sender guidelines.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.29",
+      "text_prefix": "Your email has been rate limited because you're not using a TLS connection."
+    },
+    "meaning": "The mail was not sent over TLS; Gmail requires TLS from bulk senders.",
+    "action": "Turn on TLS for outgoing SMTP.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.30",
+      "text_prefix": "Your email has been rate limited because DKIM authentication"
+    },
+    "meaning": "DKIM did not pass for this message; Gmail requires DKIM from bulk senders.",
+    "action": "Set up or fix DKIM signing for the sending domain.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.40",
+      "text_prefix": "Your email has been rate limited because the sending domain doesn't have a DMARC record"
+    },
+    "meaning": "The sending domain has no DMARC record, or the record has no policy.",
+    "action": "Publish a DMARC record with a p= policy for the sending domain.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "4.7.32",
+      "text_prefix": "Your email has been rate limited because the From: header"
+    },
+    "meaning": "The From: domain does not align with the domain that passed SPF or DKIM.",
+    "action": "Make the From: domain match the SPF or DKIM domain (DMARC alignment).",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "421",
+      "enhanced": "5.7.32",
+      "text_prefix": "Your email was blocked because the From: header"
+    },
+    "meaning": "The From: domain does not align with the domain that passed SPF or DKIM, so Gmail blocked it.",
+    "action": "Make the From: domain match the SPF or DKIM domain (DMARC alignment).",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.1.1",
+      "text_prefix": "The email account that you tried to reach does not exist."
+    },
+    "meaning": "The recipient address does not exist at Gmail.",
+    "action": "Check the address for typos or extra spaces; don’t retry the same address.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "553",
+      "enhanced": "5.1.2",
+      "text_prefix": "We weren't able to find the recipient domain."
+    },
+    "meaning": "The recipient’s domain could not be found.",
+    "action": "Check the domain part of the address for typos or stray punctuation.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.2.1",
+      "text_prefix": "The email account that you tried to reach is inactive."
+    },
+    "meaning": "The recipient’s account is disabled.",
+    "action": "Contact the recipient another way; don’t keep sending.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "552",
+      "enhanced": "5.2.2",
+      "text_prefix": "The recipient's inbox is out of storage space and inactive."
+    },
+    "meaning": "The recipient’s storage is full and the account is inactive.",
+    "action": "Contact the recipient another way.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "552",
+      "enhanced": "5.3.4",
+      "text_prefix": "Your message exceeded Google's message size limits."
+    },
+    "meaning": "The message is larger than Gmail accepts.",
+    "action": "Send a smaller message, or share large files by link.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "552",
+      "enhanced": "5.3.4",
+      "text_prefix": "Your message exceeded Google's message header size limits."
+    },
+    "meaning": "The message headers are larger than Gmail accepts.",
+    "action": "Reduce the size or number of headers.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.4.5",
+      "text_prefix": "Daily user sending limit exceeded."
+    },
+    "meaning": "The sending Google account hit its daily sending limit.",
+    "action": "Wait for the limit to reset, or use a bulk sending service.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "554",
+      "enhanced": "5.6.0",
+      "text_prefix": "Email message is malformed."
+    },
+    "meaning": "The message breaks the email format rules (RFC 5322).",
+    "action": "Fix the sending software so it produces well-formed messages.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "552",
+      "enhanced": "5.7.0",
+      "text_prefix": "This message was blocked because its content presents a potential security issue."
+    },
+    "meaning": "Gmail blocked the message because of its content or attachments.",
+    "action": "Remove blocked attachment types or share files another way.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "530",
+      "enhanced": "5.7.0",
+      "text_prefix": "Authentication required."
+    },
+    "meaning": "The mail server needs you to sign in before sending.",
+    "action": "Turn on SMTP authentication in your mail app.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "530",
+      "enhanced": "5.7.0",
+      "text_prefix": "Must issue a STARTTLS command first."
+    },
+    "meaning": "The connection must be encrypted with STARTTLS before sending.",
+    "action": "Turn on STARTTLS (or SSL/TLS) in your mail app.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "The user or domain that you are sending to (or from) has a policy"
+    },
+    "meaning": "A policy set by the recipient’s (or sender’s) administrator blocked this mail.",
+    "action": "Ask the domain’s administrator about the policy.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "This message is likely unsolicited email."
+    },
+    "meaning": "Gmail blocked the message as likely spam.",
+    "action": "Review Google’s sender guidelines.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "This message does not meet IPv6 sending guidelines"
+    },
+    "meaning": "Mail sent over IPv6 needs a PTR record and authentication, and this one fell short.",
+    "action": "Add a PTR record for the IPv6 address and set up SPF or DKIM.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "This message is likely suspicious due to the very low reputation of the sending IP address."
+    },
+    "meaning": "Gmail blocked the message because the sending IP’s reputation is very low.",
+    "action": "Improve sending practices and review Google’s sender guidelines.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "This message is likely suspicious due to the very low reputation of the sending domain."
+    },
+    "meaning": "Gmail blocked the message because the sending domain’s reputation is very low.",
+    "action": "Improve sending practices and review Google’s sender guidelines.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "Messages missing a valid address in the From: header"
+    },
+    "meaning": "The message has no valid From: address.",
+    "action": "Make the sending software set a valid From: header.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "Messages missing a valid Message-ID: header"
+    },
+    "meaning": "The message has no valid Message-ID header.",
+    "action": "Make the sending software add a valid Message-ID.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "This message is not RFC 5322 compliant"
+    },
+    "meaning": "The message breaks the email format rules (for example duplicate or missing headers).",
+    "action": "Fix the sending software so it produces well-formed messages.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.1",
+      "text_prefix": "The IP you're using to send email is not authorized to send email directly to our servers."
+    },
+    "meaning": "Gmail does not accept mail sent directly from this IP.",
+    "action": "Send through your provider’s SMTP server instead.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "534",
+      "enhanced": "5.7.14",
+      "text_prefix": "Please log in through your web browser and then try again."
+    },
+    "meaning": "Google wants you to sign in through a web browser first.",
+    "action": "Sign in to the account in a browser, then try again.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.24",
+      "text_prefix": "The SPF record of the sending domain has one or more suspicious entries."
+    },
+    "meaning": "Gmail blocked the mail because of suspicious entries in the sender’s SPF record.",
+    "action": "Clean up the sending domain’s SPF record.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.25",
+      "text_prefix": "This message was blocked because the sending IP address"
+    },
+    "meaning": "The sending IP has no matching PTR (reverse DNS) record.",
+    "action": "Ask whoever runs the sending IP to add a matching PTR record.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.26",
+      "text_prefix": "This email has been blocked because the sender is unauthenticated."
+    },
+    "meaning": "Neither SPF nor DKIM passed, so Gmail blocked the mail.",
+    "action": "Set up SPF or DKIM for the sending domain.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.26",
+      "text_prefix": "The (E)MAIL FROM domain"
+    },
+    "meaning": "The envelope sender’s SPF record ends in -all and this sending IP is not in it.",
+    "action": "Add the sending IP or service to the domain’s SPF record.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.26",
+      "text_prefix": "Unauthenticated email from"
+    },
+    "meaning": "The sender’s DMARC policy rejects mail that fails authentication, and this message failed.",
+    "action": "The sending domain’s administrator must fix SPF/DKIM alignment.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.27",
+      "text_prefix": "This message was blocked because it didn't pass SPF authentication."
+    },
+    "meaning": "SPF failed; Gmail requires SPF from bulk senders.",
+    "action": "Fix the sending domain’s SPF record.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.28",
+      "text_prefix": "There is an unusual rate of unsolicited email originating from your IP address."
+    },
+    "meaning": "Gmail blocked the sending IP for sending unusual amounts of unwanted mail.",
+    "action": "Stop the unwanted mail and follow Google’s bulk sender guidelines.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.29",
+      "text_prefix": "This message was blocked because it wasn't sent over a TLS connection."
+    },
+    "meaning": "The mail was not sent over TLS; Gmail requires TLS from bulk senders.",
+    "action": "Turn on TLS for outgoing SMTP.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.30",
+      "text_prefix": "This message was blocked because it didn't pass DKIM authentication."
+    },
+    "meaning": "DKIM failed; Gmail requires DKIM from bulk senders.",
+    "action": "Set up or fix DKIM signing.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "550",
+      "enhanced": "5.7.40",
+      "text_prefix": "Your message was blocked because the sending domain doesn't have a DMARC record"
+    },
+    "meaning": "The sending domain has no DMARC record, or the record has no policy.",
+    "action": "Publish a DMARC record with a p= policy.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "535",
+      "enhanced": "5.7.80",
+      "text_prefix": "Username and Password not accepted."
+    },
+    "meaning": "Gmail rejected the sign-in details.",
+    "action": "Check the username and password; you may need an app password.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Gmail",
+    "match": {
+      "reply": "534",
+      "enhanced": "5.7.90",
+      "text_prefix": "Application-specific password required."
+    },
+    "meaning": "This account needs an app password for mail apps.",
+    "action": "Create an app password in your Google Account and use it in the mail app.",
+    "source_url": "https://knowledge.workspace.google.com/admin/support/troubleshooting/gmail-smtp-errors-and-codes",
+    "retrieved": "2026-12-01",
+    "verified": true
+  }
+]
