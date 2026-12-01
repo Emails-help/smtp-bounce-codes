@@ -3,7 +3,12 @@ import { readFileSync } from 'node:fs';
 const data = JSON.parse(readFileSync(new URL('./smtp-bounce-codes.json', import.meta.url), 'utf8'));
 const enhancedCodes = new Map(data.enhanced.map(row => [row.code, row]));
 const replyCodes = new Map(data.replies.map(row => [row.code, row]));
-const enhancedPattern = /^[245]\.(?:0|[1-9][0-9]{0,2})\.(?:0|[1-9][0-9]{0,2})$/;
+const enhancedSyntax = /[245]\.(?:0|[1-9][0-9]{0,2})\.(?:0|[1-9][0-9]{0,2})/.source;
+const enhancedPattern = new RegExp('^' + enhancedSyntax + '$');
+// Start a logical line at a quoted SMTP reply or DSN Status field.
+const embeddedPattern = new RegExp(
+  /(?<![A-Za-z0-9_.])(?:[2345][0-9]{2}(?:[ \t]+|-[ \t]*)|status:[ \t]*)/.source +
+  enhancedSyntax + /(?![A-Za-z0-9_.])/.source, 'gi');
 const replyPattern = /^([2345][0-9]{2})(?:[ \t-]|$)/;
 const statusPattern = /^status:[ \t]*/i;
 const candidatePattern = /^[0-9]+\./;
@@ -15,7 +20,7 @@ function scan(text) {
   let reply = null, enhanced = null;
   const warnings = [], messages = [];
   const warn = message => { if (!warnings.includes(message)) warnings.push(message); };
-  for (const raw of text.split(/\r\n|\r|\n/)) {
+  for (const raw of text.replace(embeddedPattern, '\n$& ').split(/\r\n|\r|\n/)) {
     const line = raw.replace(/^[ \t]+|[ \t]+$/g, '');
     if (!line) continue;
     const status = statusPattern.exec(line);
@@ -27,7 +32,7 @@ function scan(text) {
       if (reply === null) reply = current;
       else if (current !== reply) { warn('multiple-reply-codes'); continue; }
       rest = ltrim(line.slice(match[0].length));
-    } else if (candidatePattern.test(line)) rest = line;
+    } else if (/^[0-9]\./.test(line)) rest = line;
     else continue;
     const token = rest.split(status ? /[ \t(]/ : /[ \t]/, 1)[0];
     if (exactEnhanced(token)) {
