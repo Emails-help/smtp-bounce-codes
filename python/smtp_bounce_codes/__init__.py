@@ -9,7 +9,12 @@ __all__ = ['parse', 'lookup', 'explain']
 _DATA = json.loads(files(__package__).joinpath('smtp-bounce-codes.json').read_text(encoding='utf-8'))
 _ENHANCED = {row['code']: row for row in _DATA['enhanced']}
 _REPLIES = {row['code']: row for row in _DATA['replies']}
-_ENHANCED_RE = re.compile(r'[245]\.(?:0|[1-9][0-9]{0,2})\.(?:0|[1-9][0-9]{0,2})')
+_ENHANCED_SYNTAX = r'[245]\.(?:0|[1-9][0-9]{0,2})\.(?:0|[1-9][0-9]{0,2})'
+_ENHANCED_RE = re.compile(_ENHANCED_SYNTAX)
+# A quoted SMTP reply or DSN Status field starts a logical reply line.
+_EMBEDDED_RE = re.compile(
+    r'(?<![A-Za-z0-9_.])(?:[2345][0-9]{2}(?:[ \t]+|-[ \t]*)|status:[ \t]*)'
+    + _ENHANCED_SYNTAX + r'(?![A-Za-z0-9_.])', re.IGNORECASE | re.ASCII)
 _REPLY_RE = re.compile(r'^([2345][0-9]{2})(?:[ \t-]|$)')
 _STATUS_RE = re.compile(r'^status:[ \t]*', re.IGNORECASE | re.ASCII)
 _CANDIDATE_RE = re.compile(r'^[0-9]+\.')
@@ -26,6 +31,7 @@ def _scan(text):
         if message not in warnings:
             warnings.append(message)
 
+    text = _EMBEDDED_RE.sub(r'\n\g<0> ', text)
     for raw in re.split(r'\r\n|\r|\n', text):
         line = raw.strip(' \t')
         if not line:
@@ -42,7 +48,7 @@ def _scan(text):
                 warn('multiple-reply-codes')
                 continue
             rest = line[match.end():].lstrip(' \t')
-        elif _CANDIDATE_RE.match(line):
+        elif re.match(r'^[0-9]\.', line):
             rest = line
         else:
             continue
@@ -67,7 +73,7 @@ def _scan(text):
 
 
 def parse(text):
-    """Extract the first reply and enhanced code from recognized line prefixes."""
+    """Extract the first reply and enhanced code from SMTP replies and DSN status fields."""
     return _scan(text)[0]
 
 

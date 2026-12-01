@@ -26,7 +26,20 @@
     {"text":"550- 5.1.1 text","expected":{"reply":"550","enhanced":"5.1.1","warnings":[]}},
     {"text":"Status: 5. 1.1","expected":{"reply":null,"enhanced":null,"warnings":["invalid-enhanced-code"]}},
     {"text":"550 5.1000.1 invalid","expected":{"reply":"550","enhanced":null,"warnings":["invalid-enhanced-code"]}},
-    {"text":"5500 not a reply","expected":{"reply":null,"enhanced":null,"warnings":[]}}
+    {"text":"5500 not a reply","expected":{"reply":null,"enhanced":null,"warnings":[]}},
+    {"text":"host gmail-smtp-in.l.google.com[142.250.4.27] said: 550-5.1.1 The email account...","expected":{"reply":"550","enhanced":"5.1.1","warnings":[]}},
+    {"text":"Remote server returned '550 5.1.10 RESOLVER.ADR.RecipientNotFound; ...'","expected":{"reply":"550","enhanced":"5.1.10","warnings":[]}},
+    {"text":"Diagnostic-Code: smtp; 554 5.7.1 Service unavailable","expected":{"reply":"554","enhanced":"5.7.1","warnings":[]}},
+    {"text":"recipient report (Status: 4.2.2)","expected":{"reply":null,"enhanced":"4.2.2","warnings":[]}},
+    {"text":"remote said '550 5.1.1'","expected":{"reply":"550","enhanced":"5.1.1","warnings":[]}},
+    {"text":"550 response: remote said 550 5.1.1 unavailable","expected":{"reply":"550","enhanced":"5.1.1","warnings":[]}},
+    {"text":"142.250.4.27","expected":{"reply":null,"enhanced":null,"warnings":[]}},
+    {"text":"Postfix 3.4.2","expected":{"reply":null,"enhanced":null,"warnings":[]}},
+    {"text":"Version 5.1.1","expected":{"reply":null,"enhanced":null,"warnings":[]}},
+    {"text":"host 10.250 4.2.2","expected":{"reply":null,"enhanced":null,"warnings":[]}},
+    {"text":"remote 1550 5.1.1","expected":{"reply":null,"enhanced":null,"warnings":[]}},
+    {"text":"remote 550 5.1.1.2","expected":{"reply":null,"enhanced":null,"warnings":[]}},
+    {"text":"remote 550 5.1.1000","expected":{"reply":null,"enhanced":null,"warnings":[]}}
   ],
   "lookup": [
     {"code":"5.1.1","fields":{"code":"5.1.1","registry_code":"X.1.1","kind":"enhanced","class":5,"class_meaning":"permanent failure","retry":"no","title":"Bad destination mailbox address","fallback":false}},
