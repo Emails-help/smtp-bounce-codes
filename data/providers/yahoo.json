@@ -1,0 +1,13 @@
+[
+  {
+    "provider": "Yahoo",
+    "match": {
+      "text_prefix": "[TS"
+    },
+    "meaning": "Yahoo is temporarily deferring mail from this sender, for example because of complaints, spam-like content, poor IP reputation or unusual traffic.",
+    "action": "Review the content and Yahoo’s sender requirements; if it persists, open a Yahoo Sender Support request with the full error.",
+    "source_url": "https://senders.yahooinc.com/smtp-error-codes/",
+    "retrieved": "2026-12-01",
+    "verified": true
+  }
+]

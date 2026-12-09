@@ -1,0 +1,387 @@
+[
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.0.350"
+    },
+    "meaning": "Microsoft’s generic rejection; the text after the code gives the specific cause.",
+    "action": "Read the rest of the bounce text; Microsoft has a dedicated help page for 5.0.350.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.1.20"
+    },
+    "meaning": "The message has several From: addresses but no Sender: address.",
+    "action": "Use a single From: address, or add a Sender: header.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.1.90"
+    },
+    "meaning": "The sending account hit its daily recipient limit; this can mean the account is compromised.",
+    "action": "Stay within Microsoft’s sending limits and check the account for compromise.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.2.121"
+    },
+    "meaning": "The sender went over the hourly limit for messages to this recipient.",
+    "action": "Wait and send fewer messages to this recipient.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.2.122"
+    },
+    "meaning": "The recipient went over its hourly limit for incoming messages from all senders.",
+    "action": "Wait and try again later.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.4.300"
+    },
+    "meaning": "The message expired before it could be delivered.",
+    "action": "Check that the destination server is reachable, then resend.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.57"
+    },
+    "meaning": "An app or device sending through smtp.office365.com did not sign in.",
+    "action": "Configure the app or device to authenticate before sending.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.64"
+    },
+    "meaning": "The organisation’s inbound connector is set up wrongly (relay access denied).",
+    "action": "The Microsoft 365 administrator must fix the inbound connector.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.124"
+    },
+    "meaning": "The sender is not on the group’s list of allowed senders.",
+    "action": "Ask the group owner to add you to the allowed senders.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.133"
+    },
+    "meaning": "The group only accepts mail from inside its organisation.",
+    "action": "The group owner or administrator must allow external senders.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.134"
+    },
+    "meaning": "The mailbox only accepts mail from inside its organisation.",
+    "action": "The recipient’s administrator must allow external senders.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.136"
+    },
+    "meaning": "The recipient only accepts mail from inside its organisation.",
+    "action": "The recipient’s administrator must allow external senders.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.232"
+    },
+    "meaning": "A trial tenant hit its daily limit for external recipients.",
+    "action": "Wait for the rolling 24-hour count to fall below the limit.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.233"
+    },
+    "meaning": "The tenant hit its daily limit for external recipients.",
+    "action": "Wait for the rolling 24-hour count to fall below the limit.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.236"
+    },
+    "meaning": "The tenant sent to too many external recipients from its onmicrosoft.com domain.",
+    "action": "Add a custom domain and send external mail from it.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.367"
+    },
+    "meaning": "Forwarded or relayed mail failed SPF or DKIM, often through a third-party gateway.",
+    "action": "Review the relay or forwarding setup; see Microsoft’s 5.7.367 article.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.501"
+    },
+    "meaning": "The sending account is banned for spam.",
+    "action": "Fix the cause, reset the account’s credentials and contact Microsoft support.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.502"
+    },
+    "meaning": "The sending account is banned for spam.",
+    "action": "Fix the cause, reset the account’s credentials and contact Microsoft support.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.503"
+    },
+    "meaning": "The sending account is banned for spam.",
+    "action": "Fix the cause, reset the account’s credentials and contact Microsoft support.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.504"
+    },
+    "meaning": "The recipient address is not valid.",
+    "action": "Check the address and try again.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.505"
+    },
+    "meaning": "The recipient is banned.",
+    "action": "Contact Microsoft support if you think this is a mistake.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.506"
+    },
+    "meaning": "The sending server announced itself (HELO) with the receiving server’s name instead of its own.",
+    "action": "Configure the sending server to use its own fully qualified name in HELO/EHLO.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.507"
+    },
+    "meaning": "The recipient’s organisation blocked the sending IP.",
+    "action": "Contact the recipient.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.508"
+    },
+    "meaning": "The sender’s IPv6 range sent too much mail too quickly.",
+    "action": "Slow down the sending rate.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.509"
+    },
+    "meaning": "The From: domain fails DMARC and its DMARC policy is reject.",
+    "action": "The sending domain’s administrator must fix SPF/DKIM so they pass and align.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.510"
+    },
+    "meaning": "The recipient does not accept mail over IPv6.",
+    "action": "Send over IPv4.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.511"
+    },
+    "meaning": "The sending IP is banned.",
+    "action": "Request delisting through Microsoft’s delist portal or delist@microsoft.com, quoting the full bounce.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.512"
+    },
+    "meaning": "The message has no valid From: address.",
+    "action": "Include a valid From: address, for example <name@example.com>.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.513"
+    },
+    "meaning": "The recipient’s domain blocks the sending IP with its own block list.",
+    "action": "Ask the recipient to remove the IP from their block list.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.520"
+    },
+    "meaning": "The organisation does not allow automatic forwarding to external addresses.",
+    "action": "Ask the administrator about the external forwarding policy.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.703"
+    },
+    "meaning": "The organisation blocked this recipient or domain in its Tenant Allow/Block List.",
+    "action": "Ask the administrator to review the block list entry.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.705"
+    },
+    "meaning": "Most of the tenant’s traffic looks suspicious, so its sending is banned.",
+    "action": "Fix any compromised accounts or open relays, then contact Microsoft support.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.708"
+    },
+    "meaning": "Microsoft does not accept traffic from this IP because the tenant’s traffic looks suspicious.",
+    "action": "Fix any compromised accounts or open relays, then contact Microsoft support.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.750"
+    },
+    "meaning": "The tenant sent suspicious volumes from domains it has not added and verified.",
+    "action": "Add and verify every domain the tenant sends from.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  },
+  {
+    "provider": "Microsoft 365 / Outlook.com",
+    "match": {
+      "enhanced": "5.7.800"
+    },
+    "meaning": "The sender domain is banned for spam.",
+    "action": "Contact Microsoft support.",
+    "source_url": "https://learn.microsoft.com/en-us/troubleshoot/exchange/email-delivery/ndr/non-delivery-reports-in-exchange-online",
+    "retrieved": "2026-12-01",
+    "verified": true
+  }
+]
