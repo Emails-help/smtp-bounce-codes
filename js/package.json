@@ -2,6 +2,25 @@
   "name": "smtp-bounce-codes",
   "version": "0.1.0",
   "description": "Offline SMTP reply and enhanced status code lookup",
+  "keywords": [
+    "smtp",
+    "bounce",
+    "dsn",
+    "enhanced-status-codes",
+    "email",
+    "rfc3463",
+    "rfc5321"
+  ],
+  "homepage": "https://github.com/Emails-help/smtp-bounce-codes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Emails-help/smtp-bounce-codes.git",
+    "directory": "js"
+  },
+  "bugs": {
+    "url": "https://github.com/Emails-help/smtp-bounce-codes/issues"
+  },
+  "license": "MIT",
   "author": "Emails.help",
   "type": "module",
   "main": "./index.js",
@@ -12,8 +31,16 @@
       "import": "./index.js"
     }
   },
-  "engines": { "node": ">=20" },
-  "files": ["index.js", "index.d.ts", "smtp-bounce-codes.json"],
-  "scripts": { "test": "node --test ../tests/*.test.mjs" },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "smtp-bounce-codes.json"
+  ],
+  "scripts": {
+    "test": "node --test ../tests/*.test.mjs"
+  },
   "dependencies": {}
 }
