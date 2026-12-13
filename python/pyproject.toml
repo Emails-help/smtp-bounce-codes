@@ -8,7 +8,18 @@ version = "0.1.0"
 description = "Offline SMTP reply and enhanced status code lookup"
 requires-python = ">=3.10"
 authors = [{name = "Emails.help"}]
+license = {text = "MIT"}
+keywords = ["smtp", "bounce", "dsn", "enhanced status codes", "email"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Communications :: Email",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Emails-help/smtp-bounce-codes"
+Issues = "https://github.com/Emails-help/smtp-bounce-codes/issues"
 
 [tool.setuptools.package-data]
 smtp_bounce_codes = ["smtp-bounce-codes.json"]
